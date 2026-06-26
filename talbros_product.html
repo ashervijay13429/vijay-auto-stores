@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Talbros Products - VAS</title>
+
+    <link rel="stylesheet" href="styles/talbros_products.css">
+    <link rel="stylesheet" href="styles/nav-popup.css">
+    <script src="scripts/products-popup.js" defer></script>
+</head>
+<body>
+    <header class="topbar">
+        <a href="home.html" class="logo" data-item="VAS"><img class="logo" src="images/vas_logo.png" alt="VAS logo" width="100" height="100"></a>
+        <nav>
+            <ul class="menuItems">
+                <li><a href="home.html" data-item="Home">Home</a></li>
+                <li class="nav-dropdown">
+                    <a href="#" class="products-toggle" data-item="Products">Products</a>
+                    <div class="products-popup" id="productsPopup" aria-hidden="true">
+                        <div class="submenu">
+                            <a href="#" class="submenu-toggle">Bosch ▸</a>
+                            <div class="bosch-submenu">
+                                <a href="bosch_product.html">General Parts</a>
+                                <a href="bosch_electrical_products.html">Electrical Parts</a>
+                                <a href="bosch_diesel_pump_product.html">Diesel Pump Parts</a>
+                            </div>
+                        </div>
+                        <a href="banco_product.html">Banco</a>
+                        <a href="gates_product.html">Gates</a>
+                        <a href="hl_mando_product.html">HL Mando</a>
+                        <a href="ipower_product.html">iPower</a>
+                        <a href="sofima_product.html">Sofima</a>
+                        <a href="sona_mandhira_product.html">Sona Mandhira</a>
+                        <a href="talbros_product.html">Talbros</a>
+                        <a href="uno_minda_product.html">UNO Minda</a>
+                        <a href="vir_product.html">VIR</a>
+                    </div>
+                </li>
+                <!--<li><a href="about.html" data-item="About">About</a></li>-->
+                <li><a href="contact.html" data-item="Contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div style="padding: 0 16px 12px;">
+            <a href="javascript:history.back()" style="display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border-radius:999px;background:#fff;border:1px solid #e2e8f0;color:#1f2937;text-decoration:none;font-weight:600;box-shadow:0 8px 16px rgba(0,0,0,0.08);">← Back</a>
+        </div>
+        <img src="images/CATALOG/talbros_products.JPG" alt="Talbros Products" width="100%" height="auto">
+        <!-- Add product details, images, and links here -->
+    </main>
+</body>
+</html>
