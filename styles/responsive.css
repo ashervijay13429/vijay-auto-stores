@@ -83,6 +83,9 @@ main img {
   .name {
     font-size: 44px;
     text-align: center;
+    margin: 20px auto 12px;
+    left: 0;
+    max-width: calc(100% - 20px);
   }
 
   .description,
