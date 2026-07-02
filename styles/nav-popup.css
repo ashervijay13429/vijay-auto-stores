@@ -82,3 +82,65 @@
   background: #ffe2e2;
   color: #d84343;
 }
+
+@media (max-width: 900px) {
+  .products-popup {
+    width: min(86vw, 320px);
+  }
+}
+
+@media (max-width: 768px) {
+  .topbar {
+    flex-direction: column;
+    align-items: center;
+    padding: 14px 16px;
+  }
+
+  .logo {
+    width: 72px;
+    height: 72px;
+  }
+
+  nav {
+    width: 100%;
+  }
+
+  .menuItems {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px 14px;
+  }
+
+  .menuItems a {
+    font-size: 16px;
+  }
+
+  .products-popup {
+    position: absolute;
+    left: 50%;
+    top: calc(100% + 8px);
+    width: min(92vw, 280px);
+    transform: translateX(-50%) translateY(-8px);
+    grid-template-columns: 1fr;
+  }
+
+  .products-popup.open {
+    transform: translateX(-50%) translateY(0);
+  }
+
+  .submenu {
+    position: static;
+  }
+
+  .bosch-submenu {
+    position: static;
+    width: auto;
+    margin: 6px 0 0;
+    display: none;
+  }
+
+  .submenu:hover .bosch-submenu,
+  .submenu:focus-within .bosch-submenu {
+    display: flex;
+  }
+}
